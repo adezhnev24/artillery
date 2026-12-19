@@ -1,0 +1,9 @@
+build/
+build_static/
+release/
+.vscode/
+*.exe
+*.dll
+*.a
+*.o
+*.obj
